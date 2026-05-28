@@ -1,0 +1,249 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-image: radial-gradient(circle, white, pink);
+  min-height: 100vh;
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.koverta {
+  width: 80%;
+  max-width: 400px;
+  height: auto;
+  z-index: 100;
+
+  transition: all 0.5s ease;
+}
+
+.koverta:hover {
+  width: 85%;
+  max-width: 440px;
+  cursor: pointer;
+}
+
+.koverta.otvaranje {
+  transform: scale(0);
+  opacity: 0;
+  pointer-events: none;
+  
+}
+
+.kontejner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  max-width: 500px;
+  width: 100%;
+
+  aspect-ratio: 1/1;
+
+  border: 2px solid black;
+  border-radius: 15%;
+  padding: 30px;
+  box-sizing: border-box;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: auto;
+}
+
+.kontejner:not(.hidden) {
+    animation: pojaviSe 0.5s ease forwards;
+}
+
+@keyframes pojaviSe {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes nestani {
+    from {
+        opacity: 1;
+        transform: scale(1);
+    }
+    to {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+}
+
+.nestani {
+    animation: nestani 0.5s ease forwards;
+}
+
+.uzivaj {
+  max-width: 150px;
+  background-image: radial-gradient(circle, white, pink);
+  border: 2px solid black;
+  border-radius: 15%;
+  padding: 20px 30px;
+  box-sizing: border-box;
+  font-size: 20px;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: auto;
+}
+
+.uzivaj:hover {
+  background-image: linear-gradient(to right, white, pink);
+}
+
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  background-image: radial-gradient(circle, white, pink);
+  min-height: 100vh;
+  margin: 0;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.koverta {
+  width: 80%;
+  max-width: 400px;
+  height: auto;
+  z-index: 100;
+
+  transition: all 0.5s ease;
+}
+
+.koverta:hover {
+  width: 85%;
+  max-width: 440px;
+  cursor: pointer;
+}
+
+.koverta.otvaranje {
+  transform: scale(0);
+  opacity: 0;
+  pointer-events: none;
+  
+}
+
+.kontejner {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  max-width: 500px;
+  width: 100%;
+    position: relative;
+  aspect-ratio: 1/1;
+
+  border: 2px solid black;
+  border-radius: 15%;
+  padding: 30px;
+  box-sizing: border-box;
+
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+}
+
+.kontejner:not(.hidden) {
+    animation: pojaviSe 0.5s ease forwards;
+}
+
+@keyframes pojaviSe {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+@keyframes nestani {
+    from {
+        opacity: 1;
+        transform: scale(1);
+    }
+    to {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+}
+
+.nestani {
+    animation: nestani 0.5s ease forwards;
+}
+
+.detektor-naslov {
+    margin: 0 0 10px 0;
+    color: #ff4d6d;
+    font-size: 24px;
+}
+
+.status-tekst {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+#status {
+    font-weight: bold;
+    color: red;
+}
+
+/* Kontejner za dugmad da stoje jedno pored drugog */
+.dugmad-zona {
+    display: flex;
+    gap: 15px;
+    position: relative;
+    width: 100%;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Podešavanje za roze dugme */
+#oprastam {
+    max-width: 180px;
+    width: 100%; /* Osigurava da lepo popuni prostor do max-width */
+    padding: 12px 24px; /* Daje dugmetu lepu visinu i širinu */
+    border-radius: 50px; /* KLJUČNO: Pravi oblik pilule */
+    background-image: linear-gradient(to right, #ff4d6d, #ff758f);
+    color: white;
+    border: none;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+#oprastam:hover {
+    transform: scale(1.1);
+}
+
+.sivo-dugme {
+    width: 160px; /* Umesto procente, dajemo fiksno da JS lakše računa */
+    padding: 12px 0; /* Centriramo tekst unutra */
+    border-radius: 50px;
+    background-image: linear-gradient(to right, #cccccc, #e6e6e6);
+    color: #555;
+    border: 1px solid #aaa;
+    cursor: default;
+    text-align: center;
+}
+
+.hidden {
+  display: none;
+
+}
+
+
+.hidden {
+  display: none;
+
+}
